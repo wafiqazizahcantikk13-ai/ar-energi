@@ -40,54 +40,54 @@
 
         <a-marker preset="hiro">
 
-            <!-- ========================= -->
+        <!-- ========================= -->
 <!-- MATAHARI -->
 <!-- ========================= -->
 
 <a-entity
     id="matahari"
-    position="0 2.8 -1.8"
-    scale="0.7 0.7 0.7">
+    position="0 1.8 0"
+    scale="0.6 0.6 0.6">
 
     <!-- BOLA MATAHARI -->
     <a-sphere
+        position="0 0 0"
         radius="0.6"
-        color="#FFD21F"
-        material="emissive: #FFB300; emissiveIntensity: 0.8">
+        color="#FFD21F">
     </a-sphere>
 
-    <!-- SINAR MATAHARI 1 -->
+    <!-- SINAR ATAS -->
     <a-cylinder
+        position="0 0.9 0"
         radius="0.06"
-        height="0.5"
-        color="#FFD21F"
-        position="0 0.9 0">
+        height="0.4"
+        color="#FFD21F">
     </a-cylinder>
 
-    <!-- SINAR MATAHARI 2 -->
+    <!-- SINAR BAWAH -->
     <a-cylinder
+        position="0 -0.9 0"
         radius="0.06"
-        height="0.5"
-        color="#FFD21F"
-        position="0 -0.9 0">
+        height="0.4"
+        color="#FFD21F">
     </a-cylinder>
 
-    <!-- SINAR MATAHARI 3 -->
+    <!-- SINAR KANAN -->
     <a-cylinder
-        radius="0.06"
-        height="0.5"
-        color="#FFD21F"
         position="0.9 0 0"
-        rotation="0 0 90">
+        radius="0.06"
+        height="0.4"
+        rotation="0 0 90"
+        color="#FFD21F">
     </a-cylinder>
 
-    <!-- SINAR MATAHARI 4 -->
+    <!-- SINAR KIRI -->
     <a-cylinder
-        radius="0.06"
-        height="0.5"
-        color="#FFD21F"
         position="-0.9 0 0"
-        rotation="0 0 90">
+        radius="0.06"
+        height="0.4"
+        rotation="0 0 90"
+        color="#FFD21F">
     </a-cylinder>
 
 </a-entity>
