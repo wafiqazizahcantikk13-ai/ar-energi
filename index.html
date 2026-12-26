@@ -7,7 +7,7 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
-    <title>Test AR Marker Hiro</title>
+    <title>AR Panel Surya</title>
 
     <!-- A-FRAME -->
     <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
@@ -29,31 +29,189 @@
 
 <body>
 
-    <!-- SCENE AR -->
     <a-scene
         embedded
         vr-mode-ui="enabled: false"
         arjs="sourceType: webcam; debugUIEnabled: false;">
 
+        <!-- ========================= -->
         <!-- MARKER HIRO -->
+        <!-- ========================= -->
+
         <a-marker preset="hiro">
 
-            <!-- KOTAK MERAH -->
-            <a-box
-                position="0 0.5 0"
-                rotation="0 0 0"
-                scale="1 1 1"
-                color="red"
-                animation="
-                    property: rotation;
-                    to: 0 360 0;
-                    loop: true;
-                    dur: 3000">
-            </a-box>
+            <!-- ========================= -->
+            <!-- PANEL SURYA -->
+            <!-- ========================= -->
+
+            <a-entity id="panel-surya">
+
+                <!-- PERMUKAAN PANEL -->
+                <a-box
+                    position="0 0.55 0"
+                    width="2.8"
+                    height="0.08"
+                    depth="1.8"
+                    color="#183A63">
+                </a-box>
+
+                <!-- GARIS SEL SURYA HORIZONTAL -->
+                <a-box
+                    position="0 0.60 -0.7"
+                    width="2.65"
+                    height="0.015"
+                    depth="0.02"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0 0.60 -0.35"
+                    width="2.65"
+                    height="0.015"
+                    depth="0.02"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0 0.60 0"
+                    width="2.65"
+                    height="0.015"
+                    depth="0.02"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0 0.60 0.35"
+                    width="2.65"
+                    height="0.015"
+                    depth="0.02"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0 0.60 0.7"
+                    width="2.65"
+                    height="0.015"
+                    depth="0.02"
+                    color="#9CC7E8">
+                </a-box>
+
+
+                <!-- GARIS SEL SURYA VERTIKAL -->
+
+                <a-box
+                    position="-1.05 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="-0.70 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="-0.35 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0.35 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="0.70 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+                <a-box
+                    position="1.05 0.61 0"
+                    width="0.02"
+                    height="0.015"
+                    depth="1.65"
+                    color="#9CC7E8">
+                </a-box>
+
+
+                <!-- RANGKA PANEL -->
+
+                <a-box
+                    position="-1.45 0.55 0"
+                    width="0.08"
+                    height="0.15"
+                    depth="1.9"
+                    color="#555555">
+                </a-box>
+
+                <a-box
+                    position="1.45 0.55 0"
+                    width="0.08"
+                    height="0.15"
+                    depth="1.9"
+                    color="#555555">
+                </a-box>
+
+
+                <!-- KAKI PENYANGGA -->
+
+                <a-box
+                    position="-0.9 0.15 0"
+                    width="0.10"
+                    height="0.8"
+                    depth="0.10"
+                    color="#777777"
+                    rotation="0 0 -25">
+                </a-box>
+
+                <a-box
+                    position="0.9 0.15 0"
+                    width="0.10"
+                    height="0.8"
+                    depth="0.10"
+                    color="#777777"
+                    rotation="0 0 25">
+                </a-box>
+
+
+                <!-- ANIMASI PERLAHAN -->
+
+                <a-animation
+                    attribute="rotation"
+                    to="0 360 0"
+                    dur="20000"
+                    repeat="indefinite">
+                </a-animation>
+
+            </a-entity>
 
         </a-marker>
 
+
         <!-- KAMERA -->
+
         <a-entity camera></a-entity>
 
     </a-scene>
